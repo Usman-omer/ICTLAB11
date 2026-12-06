@@ -13,6 +13,7 @@ transfer_minutes = transfer_seconds / 60
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
 print("Approx. total storage (GB):", total_gb)
+print("Added new line for a task")
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 
